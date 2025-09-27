@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            display: grid;
+        }
+        .app, .bottom {
+            background: #D9D9D9;
+            height: 22vh;
+        }
+        .middle {
+            display: grid;
+            grid-template-columns: 27% 46% 27%;
+        }
+        .middle-left, .middle-right {
+            height: 56vh;
+            background: #C0BDBD;
+        }
+        .middle-center {
+            display: grid;
+        }
+        .middle-center-top {
+            background: #827878;
+        }
+        .middle-center-bottom {
+            background: #B7ADAD;
+        }
+    </style>
+</head>
+<body>
+<div class="app"></div>
+<div class="middle">
+    <div class="middle-left"></div>
+    <div class="middle-center">
+        <div class="middle-center-top"></div>
+        <div class="middle-center-bottom"></div>
+    </div>
+    <div class="middle-right"></div>
+</div>
+<div class="bottom"></div>
+</body>
+</html>

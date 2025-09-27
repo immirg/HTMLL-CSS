@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        * {
+            margin-left: 0;
+            padding: 0;
+        }
+        body {
+            width: 1512px;
+            height: 982px;
+            display: flex;
+            padding-left: 144px;
+        }
+        .joystick {
+            margin-left: 300px;
+        }
+        .joystick, .chess, .battle {
+            width: 319px;
+            height: 492px;
+            flex-shrink: 0;
+            background: rgba(217, 217, 217, 0.30);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin: auto 62px;
+            position: relative;
+        }
+        .joystick, .battle {
+            border: 4px solid #554C4C;
+        }
+        .chess {
+            border: 4px solid #65856E;
+        }
+        .joystick-box, .battle-box {
+            z-index: 1;
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            fill: #FFF;
+            stroke-width: 4px;
+            stroke: #554C4C;
+            border: 4px solid #554C4C;
+            border-radius: 50%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            top: -55px;
+            background-color: white;
+        }
+        .chess-box {
+            z-index: 1;
+            width: 100px;
+            height: 100px;
+            flex-shrink: 0;
+            fill: #FFF;
+            stroke-width: 4px;
+            stroke: #65856E;
+            border: 4px solid #65856E;
+            border-radius: 50%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            top: -55px;
+            background-color: white;
+        }
+        p {
+            color: #000;
+            text-align: center;
+            font-family: Inter, sans-serif;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            margin-top: 4px;
+        }
+        h1 {
+            color: #000;
+            font-family: Inter, sans-serif;
+            font-size: 40px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+        }
+    </style>
+</head>
+<body>
+<section class="joystick">
+    <div class="joystick-box"><img src="img/joystick.png" alt=""></div>
+    <h1>Lorem</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+</section>
+<section class="chess">
+    <div class="chess-box"><img src="img/chess.png" alt=""></div>
+    <h1>Lorem</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+</section>
+<section class="battle">
+    <div class="battle-box"><img src="img/battle.png" alt=""></div>
+    <h1>Lorem</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+</section>
+</body>
+</html>

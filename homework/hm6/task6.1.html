@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            place-items: center;
+            background-color: #028b8b;
+        }
+        .login {
+            height: 350px;
+            width: 550px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .login>h1 {
+            display: flex;
+            justify-content: center;
+            place-items: center;
+            height: 80px;
+            width: 100%;
+            background-color: #e9f3f3;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+        }
+        form {
+            margin: 20px;
+            display: flex;
+            justify-content: center;
+            place-items: center;
+        }
+        .popup-login {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin: 20px 60px 30px 60px;
+        }
+        .input-data {
+            margin: 10px 0 20px 0;
+            width: 100%;
+            height: 25px;
+        }
+        div.login>form.popup-login>div {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+        }
+        .checkbox {
+            margin: 10px auto 0 10px;
+        }
+        div.login>form.popup-login>div>button {
+            background-color: #e9f3f3;
+            height: 30px;
+            width: 100px;
+            margin-left: 160px;
+            border-radius: 10px;
+            border-width: 1px;
+        }
+    </style>
+</head>
+<body>
+<div class="login">
+    <h1>Вход в личный кабинет</h1>
+    <form class="popup-login">
+        <input class="input-data" type="text" name="email" placeholder="Логин или емейл">
+        <input class="input-data" type="password" name="password" placeholder="Пароль">
+        <div><label>Запомнить меня<input class="checkbox" type="checkbox" name="rememberMy"></label>
+        <button>Вход</button></div>
+    </form>
+</div>
+</body>
+</html>

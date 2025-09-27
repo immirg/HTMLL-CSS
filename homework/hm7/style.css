@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+}
+/*-------------------menu-------------------*/
+header {
+    display: flex;
+    flex-direction: column;
+    width: 1400px;
+    height: 692px;
+    flex-shrink: 0;
+    background: #24204A;
+}
+.main-menu {
+    display: flex;
+    top: 0;
+    justify-content: space-between;
+    width: 1400px;
+    height: 113px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    background: #24204A;
+    position: fixed;
+}
+.header-lorem {
+    color: #E5E5E5;
+    font-family: Inter, sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    opacity: 0.6;
+    margin-left: 115px;
+    margin-top: 48px;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    margin-top: 51px;
+}
+header>.main-menu>nav>ul.menu>li a {
+    margin-left: 63px;
+    color: #FFF;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-decoration: none;
+}
+header>.main-menu>nav>ul.menu>li {
+    list-style-type: none;
+}
+ul:last-child {
+    margin-right: 115px;
+}
+
+/*------------------------one-position----------------------*/
+.position {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 113px;
+}
+.left-position {
+    margin-left: 115px;
+    display: flex;
+    flex-direction: column;
+}
+.button-one-position {
+    width: 145px;
+    height: 41px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #4B4864;
+    color: #8E88C1;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 130%;
+    letter-spacing: 0.8px;
+    margin-top: 85px;
+    border: none;
+}
+.h1-left-position {
+    width: 261px;
+    color: #FFF;
+    font-family: Inter, sans-serif;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.8px;
+    margin: 32px auto 32px 0;
+}
+.p-left-position {
+    /*width: 570px;*/
+    height: 85px;
+    flex-shrink: 0;
+    color: #8E88C1;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 130%;
+    letter-spacing: 0.8px;
+    margin-bottom: 32px;
+}
+.button-about-left-position {
+    width: 200px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #3F50E7;
+    box-shadow: 0 6px 20px 0 rgba(0, 255, 224, 0.20);
+    border: none;
+    color: #FFF;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+.right-position-box {
+    width: 375px;
+    height: 411px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #827EAC;
+    box-shadow: 0 4px 50px 0 rgba(0, 0, 0, 0.25);
+    margin: 67px 132px auto auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*--------------------main-------------------*/
+
+main {
+    width: 1400px;
+    height: 764px;
+    flex-shrink: 0;
+    background: #071341;
+}
+.main-top {
+    display: flex;
+}
+.sun1, .sun2, .sun3, .sun4, .sun5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56.144px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    margin: 50px 18px 50px 0; // 192px
+}
+
+.sun1 {
+    background: #FF6853;
+    margin-left: 115px;
+}
+.sun2 {
+    background: #FF537C;
+}
+.sun3 {
+    background: #80D2C4;
+}
+.sun4 {
+    background: #3F50E7;
+}
+.sun5 {
+    background: #95CB7C;
+}
+main>section.main-top>div>p {
+    width: 38.098px;
+    color: #FFF;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 40px 150px 0 0;
+}
+main>section.main-top>div>p>span {
+    width: 101.26px;
+    color: #8E88C1;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0.8px;
+}
+.main-middle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+main>section.main-middle>h2 {
+    width: 1074px;
+    color: #FFF;
+    text-align: center;
+    font-family: Inter, sans-serif;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 42px;
+    margin-bottom: 50px;
+}
+main>section.main-middle>p {
+    color: #8E88C1;
+    text-align: center;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0.8px;
+    margin-bottom: 50px;
+}
+.main-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*flex-direction: column;*/
+}
+.sun-box {
+    display: flex;
+    align-items: center;
+    width: 209px;
+    height: 206px;
+    flex-shrink: 0;
+    flex-direction: column;
+    border-radius: 8px;
+    border: 2px solid #8E88C1;
+    margin-left: 32px;
+}
+main>section.main-bottom>div>p {
+    width: 178px;
+    color: #8E88C1;
+    text-align: center;
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0.8px;
+}
+section.main-bottom>div.sun-box>img {
+    width: 52px;
+    height: 52px;
+    margin: 30px auto 30px auto;
+}
+
+.iframe {
+    width: 1400px;
+    height: 664px;
+    flex-shrink: 0;
+}
+
+/*-----------------------footer---------------------*/
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1400px;
+    height: 94px;
+    flex-shrink: 0;
+    background: #071341;
+}
+.footer>p {
+    width: 96px;
+    height: 24.039px;
+    flex-shrink: 0;
+    color: #FFF;
+    font-family: Inter, sans-serif;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 200%;
+}

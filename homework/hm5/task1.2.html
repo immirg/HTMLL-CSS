@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            place-items: center;
+            height: 100vh;
+        }
+        .line {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        section {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            border: 1.5px solid black;
+            margin: 20px;
+            background-color: white;
+            animation: blink 5s linear infinite;
+        }
+        .elem-1 {
+            animation-delay: 0s;
+        }
+        .elem-2 {
+            animation-delay: 1s;
+        }
+        .elem-3 {
+            animation-delay: 2s;
+        }
+        .elem-4 {
+            animation-delay: 3s;
+        }
+        .elem-5 {
+            animation-delay: 4s;
+        }
+        @keyframes blink {
+            0%, 19.999% {background: white;}
+            20%, 40% {background: black;}
+            40.001%, 100% {background: white;}
+        }
+    </style>
+</head>
+<body>
+<div class="line">
+    <section class="elem-1"></section>
+    <section class="elem-2"></section>
+    <section class="elem-3"></section>
+    <section class="elem-4"></section>
+    <section class="elem-5"></section>
+</div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #1E1E1E;
+    height: 3004px;
+    font-family: "Bowlby One", serif;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+header {
+    display: flex;
+    justify-content: end;
+    margin-top: 36px;
+    margin-right: 20px;
+    color: #E9E3DC;
+}
+.menu-header {
+    margin: 21px 59px 0 21px;
+}
+.header, button {
+    display: flex;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 96.896%;
+    text-transform: uppercase;
+}
+button {
+    font-family: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #B3A0CD;
+    width: 203px;
+    height: 60px;
+    color: black;
+    margin-right: 51px;
+}
+
+/*-----------------title---------------*/
+
+.title {
+    color: #E9E3DC;
+    text-align: center;
+    font-size: 107.088px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 88.896%;
+    letter-spacing: -2.142px;
+    text-transform: uppercase;
+    margin-top: 74px;
+}
+.burgers {
+    margin-top: 33px;
+}
+
+/*---------------green-box-------------*/
+.about-us {
+    display: flex;
+    height: 369px;
+    width: 1340px;
+    background-color: #D1EF53;
+    margin: 32px auto 64px auto;
+    border-radius: 30px;
+    border: 4px solid #1E1E1E;
+}
+.green-box-left-side {
+    color: #1E1E1E;
+    font-size: 70px;
+    line-height: 88.896%; /* 62.228px */
+    text-transform: uppercase;
+    height: 186px;
+    width: 533px;
+    padding: 98px 28px 85px 109px;
+}
+.button-about-us {
+    width: 176px;
+    height: 60px;
+    flex-shrink: 0;
+    background-color: #E9E3DC;
+    border: 4px solid #1E1E1E;
+    box-shadow: 8px 8px 0 0 #000;
+}
+.lorem-ipsum {
+    width: 521px;
+    height: 75px;
+    flex-shrink: 0;
+    color: #1E1E1E;
+    font-family: Inter, serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 139.896%; /* 33.575px */
+    letter-spacing: -0.48px;
+    margin: 100px 149px 34px 0;
+}
+
+/*------------------food--------------------*/
+
+.menu {
+    display: flex;
+    justify-content: center;
+    width: 1340px;
+    gap: 40px;
+    margin: 0 auto;
+}
+.french-fries, .three-burgers {
+    border-radius: 30px;
+    width: 650px;
+    height: 753px;
+    flex-shrink: 0;
+    border: 4px solid #E9E3DC;
+    background: lightgray 50%;
+    display: block;
+}
+
+/*------------------get-started--------------------*/
+.get-started {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 40px;
+}
+.photo-bar {
+    border-radius: 30px;
+    border: 4px solid #D9D9D9;
+    background: lightgray 50%;
+}
+.get-started div {
+    width: 895px;
+    color: #E9E3DC;
+    text-align: center;
+    font-family: "Bowlby One", serif;
+    font-size: 70px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 101.896%;
+    text-transform: uppercase;
+}
+.get-started button {
+    background-color: #D1EF53;
+}
+.footer-txt {
+    margin: 64px auto 33px auto;
+}

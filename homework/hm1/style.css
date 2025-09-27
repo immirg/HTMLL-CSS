@@ -1,0 +1,24 @@
+p {
+    background-color: rgba(247, 240, 237, 0.9);
+    font-size: 20px;
+    margin-bottom: 50px;
+    margin-left: 70px;
+    padding: 20px;
+}
+span {
+    padding: 10px;
+}
+h2 {
+    background-color: rgba(247, 240, 237, 0.9);
+    font-size: 32px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 70px;
+    padding: 20px;
+}
+body {
+    background-image: url("images/photo.avif");
+    background-size: cover;
+    width: 60%;
+    background-position: center;
+}

@@ -1,0 +1,33 @@
+@media screen and (min-width: 769px) and (max-width: 1240px) {
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    main {
+        margin: 48px 24px;
+        height: auto;
+        width: auto;
+    }
+    body {
+        min-height: auto;
+        min-width: auto;
+    }
+    section {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 720px;
+        height: 556px;
+    }
+    div {
+        height: 258px;
+        width: 348px;
+        margin-left: 0;
+        mergin-top: 0;
+    }
+    .sect1 {
+        margin-bottom: 40px;
+    }
+}

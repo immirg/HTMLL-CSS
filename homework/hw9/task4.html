@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            display: grid;
+            height: 100vh;
+            grid-template-rows: 21% auto 21%;
+        }
+        h1 {
+            font-family: Inter, sans-serif;
+            font-size: 45px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+        }
+        .header {
+            background: #8D8484;
+        }
+        .header, .footer {
+            color: #000;
+        }
+        .header, .content-1, .content-2, .content-3, .spam-1, .spam-2, .footer {
+            display: grid;
+            align-items: center;
+            justify-content: center;
+        }
+        .middle {
+            color: #FFF;
+        }
+        .middle {
+            display: grid;
+            grid-template-columns: 73% 27%;
+        }
+        .content-1 {
+            background: #776969;
+        }
+        .content-2 {
+            background: #643030;
+        }
+        .content-3 {
+            background: #441818;
+        }
+        .spam-1 {
+            background: #937575;
+        }
+        .spam-2 {
+            background: #644C4C;
+        }
+        .footer {
+            background: #BDBDBD;
+        }
+        .middle-left {
+            display: grid;
+        }
+        .middle-right {
+            display: grid;
+        }
+    </style>
+</head>
+<body>
+<div class="header"><h1>Header</h1></div>
+<div class="middle">
+    <div class="middle-left">
+        <div class="content-1"><h1>Content-1</h1></div>
+        <div class="content-2"><h1>Content-2</h1></div>
+        <div class="content-3"><h1>Content-3</h1></div>
+    </div>
+    <div class="middle-right">
+        <div class="spam-1"><h1>spam-1</h1></div>
+        <div class="spam-2"><h1>spam-2</h1></div>
+    </div>
+</div>
+<div class="footer"><h1>footer</h1></div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+@media screen and (max-width: 480px){
+    main {
+        margin: 0;
+        display: flex;
+        min-width: 375px;
+    }
+    main>div {
+        display: flex;
+        margin-top: 32px;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        width: 343px;
+    }
+    div {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    img {
+        width: 343px;
+        height: 257.26px;
+        border-radius: 10px;
+        max-width: 100%;
+    }
+    p {
+        margin-bottom: 40px;
+    }
+    div:last-child {
+        padding-top: 0;
+    }
+}
