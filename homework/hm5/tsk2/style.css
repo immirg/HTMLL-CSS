@@ -20,18 +20,23 @@ header {
     margin-right: 20px;
     color: #E9E3DC;
 }
+.header ul {
+    display: flex;
+    justify-content: end;
+    list-style-type: none;
+    text-transform: uppercase;
+}
 .menu-header {
     margin: 21px 59px 0 21px;
 }
-.header, button {
+.header-button {
     display: flex;
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
     line-height: 96.896%;
-    text-transform: uppercase;
 }
-button {
+button, .header-button {
     font-family: inherit;
     display: flex;
     justify-content: center;
@@ -48,13 +53,15 @@ button {
 .title {
     color: #E9E3DC;
     text-align: center;
+    margin-top: 74px;
+}
+.title h1 {
     font-size: 107.088px;
     font-style: normal;
     font-weight: 400;
     line-height: 88.896%;
     letter-spacing: -2.142px;
     text-transform: uppercase;
-    margin-top: 74px;
 }
 .burgers {
     margin-top: 33px;
