@@ -17,7 +17,7 @@ h2 {
     padding: 20px;
 }
 body {
-    background-image: url("images/photo.avif");
+    background-image: url("../tsk5/images/photo.avif");
     background-size: cover;
     width: 60%;
     background-position: center;
